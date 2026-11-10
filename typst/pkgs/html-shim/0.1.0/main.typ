@@ -116,9 +116,9 @@
 #let callout(title, body) = context {
   if target() == "html" {
     html.elem(
-      "div",
+      "aside",
       attrs: (
-        class: "py-2 px-4 text-[0.8em] rounded-md border-1 border-slate-200 dark:border-zinc-700 bg-slate-50 dark:bg-overlay leading-[1.5em]",
+        class: "py-2 px-4 text-[0.8em] rounded-md border-1 border-slate-200 dark:border-zinc-700 bg-slate-50 dark:bg-overlay leading-[1.5em] my-2",
       ),
       {
         html.elem("div", smallcaps(all: true, title))
