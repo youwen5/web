@@ -197,7 +197,21 @@
 
   #entry-wrapper[
     #experience-entry(
-      date: [03/25 --- 07/31],
+      date: [12/26 --- now],
+      location: [Cambridge, Massachusetts],
+      employer: [#context if target() == "html" { sym.space } #link(
+          "https://alpa.ca/",
+        )[Alpaca Research]],
+      title: [Research Engineer],
+      [#text(
+        10pt,
+        [
+          - Inference for the rest of us.
+        ],
+      )],
+    )
+    #experience-entry(
+      date: [03/25 --- 07/25],
       location: [Santa Barbara, California],
       employer: [SB Hacks],
       title: [Director of Development],
@@ -241,7 +255,7 @@
         date: [09/22 --- 06/24],
         location: [SF Bay Area, CA],
         employer: [FIRST Robotics Team 1280],
-        title: [Artificial intelligence lead],
+        title: [Autonomy lead],
         [#text(10pt, [
           - Worked on autonomous decision making and path planning algorithms
           - Replaced the venerable *BozoAuto* autonomous subroutine with the

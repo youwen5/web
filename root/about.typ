@@ -15,18 +15,16 @@ title: "About"
   the tradition of hackers of yore.
 ]
 
-My whereabouts are sort of all over the place recently, but you can find me in
-traveling around China right now, or typically around the San Francisco Bay
-Area when I'm in the U.S. I'll be in Berkeley, California starting in the fall
-of 2026.
+My whereabouts are sort of all over the place recently, but I live in
+California in the SF Bay Area, usually in Berkeley. I am intermittently all
+over the world, most often Cambridge, MA and Shanghai, China.
 
-Some favored pastimes include taking photos, playing guitar
-(poorly), video games, hacking of all sorts, and long walks along the beach.
+I like taking photos, playing guitar (poorly), video games, hacks of all sorts,
+and long walks along the beach.
 
 Lately, besides hacking on random projects, my time has been mostly split
 between managing #link("https://functor.systems")[functor.systems], a hacker collective
-building cool stuff, and working on a few hardware/software projects with
-the #link("https://www.mit.edu/~ajzd/opencompute/")[MIT OpenCompute Lab].
+building cool stuff, school, and work.
 
 I occasionally attend hackathons for fun. Most recently, I won the grand prize
 at #link("https://hackmit.org/")[HackMIT 2025]. I've also won prizes at

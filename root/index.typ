@@ -38,11 +38,16 @@ title: Youwen Wu >> Welcome Home.
   )
 }
 
-#html.elem("p", attrs: (class: "prose-xl lg:prose-2xl"))[
+#html.elem("p", attrs: (class: "prose-xl lg:prose-2xl lg:!mb-0"))[
   #smallcaps(all: true)[Hi there. This is Youwen]. I study
   #link("https://en.wikipedia.org/wiki/Abstract_nonsense")[abstract nonsense]
-  and hack on computers at #link("https://berkeley.edu")[UC Berkeley.] Welcome
-  to my corner of the World Wide Web.
+  and hack on computers at #link("https://berkeley.edu")[UC Berkeley], and I
+  work at #link("https://alpa.ca/")[Alpaca Research.]
+]
+
+
+#html.elem("p", attrs: (class: "prose-xl lg:prose-2xl lg:!mt-[0.5em]"))[
+  Welcome to my corner of the World Wide Web.
 ]
 
 // #webimg(
@@ -73,24 +78,21 @@ title: Youwen Wu >> Welcome Home.
 }
 
 I help run #link("https://functor.systems")[functor.systems], a small computing
-community, and tinker with #link("https://www.mit.edu/~ajzd/opencompute/")[MIT
-  OpenCompute]
+community. At #link("https://alpa.ca")[Alpaca], we are developing a new compute architecture for an efficient vertically integrated inference stack
 ⁂
 #invert[
   I care about #link("https://www.gnu.org/philosophy/free-sw.html")[free
-    software.] I developed
+    software]. I maintain and daily drive
   #link("https://code.functor.systems/functor.systems/functorOS")[functorOS], an
   experimental NixOS-based Linux distribution
 ]
 ⁂
-I like #link("https://stallman.org/articles/on-hacking.html")[hacking], and
-hackathons. I helped organize the 2026 #link("https://sbhacks.com/")[SB
-  Hacks], the headliner hackathon of UC Santa Barbara, and was briefly its Director
-of Development
+I like #link("https://stallman.org/articles/on-hacking.html")[hacking] and
+hackathons. I've organized university hackathons as a technical director
 ⁂
 #invert[
-  Previously, I was at #link("https://www.ucsb.edu/")[UC Santa Barbara.]
-  I also spent a semester in the CS department at
+  Previously, I was at #link("https://www.ucsb.edu/")[UC Santa Barbara],
+  and I also spent a semester in the CS department at
   #link("https://www.tsinghua.edu.cn/en")[Tsinghua University]
 ]
 ⁂
@@ -551,6 +553,10 @@ what I'm up to right now. Or #link("/explore")[explore] the other pages on this 
 
   #html.elem("div", attrs: (class: "space-y-2 prose-lg"))[
     #double-entry[
+      Research Engineer \
+      Alpaca Research Corp.
+    ]
+    #double-entry[
       B.A. Mathematics, Computer Science \
       University of California, Berkeley ('28)
     ]
@@ -567,8 +573,8 @@ what I'm up to right now. Or #link("/explore")[explore] the other pages on this 
     #location-entry(area: [in Berkeley], country-or-state: [
       #smallcaps(all: true)[California, USA]
     ])
-    #location-entry(area: [near San Francisco], country-or-state: [
-      #smallcaps(all: true)[California, USA]
+    #location-entry(area: [sometimes in Cambridge], country-or-state: [
+      #smallcaps(all: true)[Massachusetts, USA]
     ])
     #location-entry(area: [previously in Beijing], country-or-state: [
       #smallcaps(all: true)[China]
