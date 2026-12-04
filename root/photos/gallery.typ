@@ -33,7 +33,7 @@ title: "Photo Gallery"
   // } else { base-class }
   let final-class = (
     base-class
-      + if data.rating >= 4 {
+      + if data.at("rating", default: 0) >= 4 {
         " group-[.show-selected]:hidden"
       } else { "" }
   )
@@ -75,19 +75,27 @@ title: "Photo Gallery"
               #if data.location != none [
                 @ #data.location
               ]
-              ·
-              #(data.focal-length)mm
-              ·
-              f/#(data.f-number)
-              ·
-              1⁄#data.shutter
-              ·
-              ISO #data.iso
-              ·
-              #let cameraModel = if data.camera.model == "ILCE-7CM2" [
-                #(sym.alpha)7Cii
-              ] else { data.camera.model }
-              #data.camera.make #cameraModel
+              #if data.focal-length != none [
+                ·
+                #(data.focal-length)mm
+              ]
+              #if data.f-number != none [
+                ·
+                f/#(data.f-number)
+              ]
+              #if data.shutter != none [
+                ·
+                1⁄#data.shutter
+              ]
+              #if (
+                (data.camera.make != none) and (data.camera.model != none)
+              ) [
+                ·
+                #let cameraModel = if data.camera.model == "ILCE-7CM2" [
+                  #(sym.alpha)7Cii
+                ] else { data.camera.model }
+                #data.camera.make #cameraModel
+              ]
             ],
           )
           #if data.caption != none [
@@ -171,15 +179,14 @@ title: "Photo Gallery"
 #let photo-urls = (
   json("manifest.json")
     .photos
+    .slice(0, 10)
     .map(x => (
       web-url: x.webUrl,
       fullres: x.originalUrl,
       date: parseDate(x.exif.at("capturedAt", default: x.uploadedAt)).display(
         "[day padding:zero] [month repr:short], [year]",
       ),
-      caption: if x.at("description", default: none) != none {
-        x.description
-      } else { none },
+      caption: x.at("description", default: none),
       alt: x.altText,
       location: {
         let city = x.location.at("city", default: none)
@@ -191,13 +198,20 @@ title: "Photo Gallery"
           country == none
         ) { city + ", Earth" } else { city + ", " + country }
       },
-      camera: (make: x.exif.cameraMake, model: x.exif.cameraModel),
-      focal-length: x.exif.focalLength35mmEquivalent,
-      f-number: x.exif.fNumber,
-      shutter: str(100 / x.exif.exposureTimeSeconds),
-      iso: x.exif.iso,
-      mp: x.megapixels,
-      rating: if x.rating == none { 0 } else { x.rating },
+      camera: (
+        make: x.exif.at("cameraMake", default: none),
+        model: x.exif.at("cameraModel", default: none),
+      ),
+      focal-length: x.exif.at("focalLength35mmEquivalent", default: none),
+      f-number: x.exif.at("fNumber", default: none),
+      shutter: {
+        let exposureTime = x.exif.at("exposureTimeSeconds", default: none)
+        if exposureTime != none {
+          str(100 / exposureTime)
+        } else { none }
+      },
+      iso: x.exif.at("iso", default: none),
+      mp: x.at("megapixels", default: none),
       aspect: str(x.originalWidth / x.originalHeight),
     ))
 )

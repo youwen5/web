@@ -295,9 +295,7 @@ what I'm up to right now. Or #link("/explore")[explore] the other pages on this 
       date: parseDate(x.exif.at("capturedAt", default: x.uploadedAt)).display(
         "[day padding:zero] [month repr:short], [year]",
       ),
-      caption: if x.at("description", default: none) != none {
-        x.description
-      } else { none },
+      caption: x.at("description", default: none),
       alt: x.altText,
       location: {
         let city = x.location.at("city", default: none)
@@ -309,12 +307,20 @@ what I'm up to right now. Or #link("/explore")[explore] the other pages on this 
           country == none
         ) { city + ", Earth" } else { city + ", " + country }
       },
-      camera: (make: x.exif.cameraMake, model: x.exif.cameraModel),
-      focal-length: x.exif.focalLength35mmEquivalent,
-      f-number: x.exif.fNumber,
-      shutter: str(100 / x.exif.exposureTimeSeconds),
-      iso: x.exif.iso,
-      mp: x.megapixels,
+      camera: (
+        make: x.exif.at("cameraMake", default: none),
+        model: x.exif.at("cameraModel", default: none),
+      ),
+      focal-length: x.exif.at("focalLength35mmEquivalent", default: none),
+      f-number: x.exif.at("fNumber", default: none),
+      shutter: {
+        let exposureTime = x.exif.at("exposureTimeSeconds", default: none)
+        if exposureTime != none {
+          str(100 / exposureTime)
+        } else { none }
+      },
+      iso: x.exif.at("iso", default: none),
+      mp: x.at("megapixels", default: none),
       aspect: str(x.originalWidth / x.originalHeight),
     ))
 )
@@ -364,17 +370,27 @@ what I'm up to right now. Or #link("/explore")[explore] the other pages on this 
                 @ #data.location
               ]
               #html.span(class: "hidden md:inline", [
-                ·
-                #(data.focal-length)mm
-                ·
-                f/#(data.f-number)
-                ·
-                1⁄#data.shutter
-                ·
-                #let cameraModel = if data.camera.model == "ILCE-7CM2" [
-                  #(sym.alpha)7Cii
-                ] else { data.camera.model }
-                #data.camera.make #cameraModel
+                #if data.focal-length != none [
+                  ·
+                  #(data.focal-length)mm
+                ]
+                #if data.f-number != none [
+                  ·
+                  f/#(data.f-number)
+                ]
+                #if data.shutter != none [
+                  ·
+                  1⁄#data.shutter
+                ]
+                #if (
+                  (data.camera.make != none) and (data.camera.model != none)
+                ) [
+                  ·
+                  #let cameraModel = if data.camera.model == "ILCE-7CM2" [
+                    #(sym.alpha)7Cii
+                  ] else { data.camera.model }
+                  #data.camera.make #cameraModel
+                ]
               ])
             ],
           )
