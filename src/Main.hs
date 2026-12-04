@@ -202,7 +202,10 @@ generateSite = do
           >>= blazeTemplater indexTemplate defaultContext
           >>= universalOptimizer
 
-    match "root/teaching/what-computers-cannot-do/course-notes.typ" $ version "pdf" $ do
+    match
+      ( "root/teaching/what-computers-cannot-do/course-notes.typ"
+          .||. "root/teaching/theorem-proving-in-lean/course-notes.typ"
+      ) $ version "pdf" $ do
       reroute $ \p ->
         dropFirstParent $
           takeDirectory p
