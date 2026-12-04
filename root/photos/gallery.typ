@@ -179,7 +179,6 @@ title: "Photo Gallery"
 #let photo-urls = (
   json("manifest.json")
     .photos
-    .slice(0, 10)
     .map(x => (
       web-url: x.webUrl,
       fullres: x.originalUrl,
