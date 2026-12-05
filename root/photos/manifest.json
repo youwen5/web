@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "revision": 196,
-  "updatedAt": "2026-12-04T09:40:55.192Z",
+  "revision": 203,
+  "updatedAt": "2026-12-04T22:48:47.423Z",
   "photos": [
     {
       "id": "82938949-f019-4882-b943-0c3af723aa3d",
@@ -112,7 +112,8 @@
       "webBytes": 664138,
       "webMime": "image/webp",
       "webWidth": 1780,
-      "webHeight": 1180
+      "webHeight": 1180,
+      "film": "Kodak Ultramax 400"
     },
     {
       "id": "f816a20c-5a12-4e25-852c-22f219860ba8",
@@ -128,7 +129,10 @@
       "originalOrientation": 1,
       "megapixels": 5.42,
       "rating": 1,
-      "location": {},
+      "location": {
+        "city": "Sausalito",
+        "country": "USA"
+      },
       "exif": {
         "cameraMake": "NORITSU KOKI",
         "cameraModel": "EZ Controller"
@@ -138,7 +142,8 @@
       "webBytes": 881274,
       "webMime": "image/webp",
       "webWidth": 1626,
-      "webHeight": 1291
+      "webHeight": 1291,
+      "film": "Kodak Ultramax 400"
     },
     {
       "id": "eb56c23a-f925-4779-aa4a-b7780111a2ca",
@@ -170,7 +175,8 @@
       "webBytes": 633194,
       "webMime": "image/webp",
       "webWidth": 1780,
-      "webHeight": 1180
+      "webHeight": 1180,
+      "film": "Kodak Ultramax 400"
     },
     {
       "id": "630bf2b7-cb43-4c6a-83ba-c9ebe567aa76",
@@ -202,7 +208,8 @@
       "webBytes": 674540,
       "webMime": "image/webp",
       "webWidth": 1799,
-      "webHeight": 1168
+      "webHeight": 1168,
+      "film": "Kodak Ultramax 400"
     },
     {
       "id": "048279f2-d12d-46a8-aece-cb17f7030e1e",
@@ -234,7 +241,8 @@
       "webBytes": 843510,
       "webMime": "image/webp",
       "webWidth": 1829,
-      "webHeight": 1148
+      "webHeight": 1148,
+      "film": "Kodak Ultramax 400"
     },
     {
       "id": "e4725f5a-f17a-49f6-9a84-0292bf1642b5",
