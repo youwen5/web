@@ -16,8 +16,8 @@ someone about all the places I planned to be by the end of 2026, and I guess I
 realized that traveling has become a big source of joy in my life. Certainly
 enough to deserve a page on this site.
 
-I'm planning to be in Europe this winter, then NYC, and then Cambridge for the
-month of January.
+I'm planning to be in Korea and Europe this winter, then NYC, and then
+Cambridge for the month of January.
 
 This page is pretty empty for now, but I made it as a reminder to collect
 together pictures and stories and start putting together zines / other media
