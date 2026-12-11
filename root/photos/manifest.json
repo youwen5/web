@@ -1,8 +1,52 @@
 {
   "version": 4,
-  "revision": 203,
-  "updatedAt": "2026-12-04T22:48:47.423Z",
+  "revision": 205,
+  "updatedAt": "2026-12-11T19:43:47.092Z",
   "photos": [
+    {
+      "id": "20fdc161-4514-48da-832b-df78ad061b19",
+      "uploadedAt": "2026-12-11T19:43:40.489Z",
+      "description": "Full moon.",
+      "altText": "Long exposure taken over Donner Pass, Lake Tahoe",
+      "originalName": "DSC05587.jpg",
+      "originalKey": "originals/2026/12/20fdc161-4514-48da-832b-df78ad061b19.jpg",
+      "originalUrl": "https://photos.youwen.dev/originals/2026/12/20fdc161-4514-48da-832b-df78ad061b19.jpg",
+      "originalBytes": 2522281,
+      "originalMime": "image/jpeg",
+      "originalWidth": 7032,
+      "originalHeight": 4688,
+      "originalOrientation": 1,
+      "megapixels": 32.97,
+      "rating": 0,
+      "location": {
+        "place": "Donner Pass",
+        "city": "Lake Tahoe",
+        "country": "USA"
+      },
+      "exif": {
+        "cameraMake": "SONY",
+        "cameraModel": "ILCE-7CM2",
+        "lensModel": "24-70mm F2.8 DG DN II | Art 024",
+        "lensSpecification": {
+          "minFocalLengthMm": 24,
+          "maxFocalLengthMm": 70,
+          "minFNumberAtMinFocalLength": 2.8,
+          "minFNumberAtMaxFocalLength": 2.8
+        },
+        "focalLengthMm": 26.6,
+        "focalLength35mmEquivalent": 26,
+        "capturedAt": "2026-11-24T18:38:43-08:00",
+        "exposureTimeSeconds": 2,
+        "fNumber": 2.8,
+        "iso": 1250
+      },
+      "webKey": "web/2026/12/20fdc161-4514-48da-832b-df78ad061b19.webp",
+      "webUrl": "https://photos.youwen.dev/web/2026/12/20fdc161-4514-48da-832b-df78ad061b19.webp",
+      "webBytes": 192676,
+      "webMime": "image/webp",
+      "webWidth": 1775,
+      "webHeight": 1183
+    },
     {
       "id": "82938949-f019-4882-b943-0c3af723aa3d",
       "uploadedAt": "2026-12-04T09:33:10.486Z",
@@ -38,49 +82,6 @@
       "webMime": "image/webp",
       "webWidth": 1673,
       "webHeight": 1255
-    },
-    {
-      "id": "814fa294-6f12-429e-a888-f279febe66a4",
-      "uploadedAt": "2026-12-04T09:33:12.039Z",
-      "description": "Full moon.",
-      "altText": "",
-      "originalName": "DSC05587.jpeg",
-      "originalKey": "originals/2026/12/814fa294-6f12-429e-a888-f279febe66a4.jpg",
-      "originalUrl": "https://photos.youwen.dev/originals/2026/12/814fa294-6f12-429e-a888-f279febe66a4.jpg",
-      "originalBytes": 3035003,
-      "originalMime": "image/jpeg",
-      "originalWidth": 4608,
-      "originalHeight": 3072,
-      "originalOrientation": 1,
-      "megapixels": 14.16,
-      "rating": 3,
-      "location": {
-        "city": "Lake Tahoe",
-        "country": "USA"
-      },
-      "exif": {
-        "cameraMake": "SONY",
-        "cameraModel": "ILCE-7CM2",
-        "lensModel": "24-70mm F2.8 DG DN II | Art 024",
-        "lensSpecification": {
-          "minFocalLengthMm": 24,
-          "maxFocalLengthMm": 70,
-          "minFNumberAtMinFocalLength": 2.8,
-          "minFNumberAtMaxFocalLength": 2.8
-        },
-        "focalLengthMm": 26.6,
-        "focalLength35mmEquivalent": 26,
-        "capturedAt": "2026-11-24T18:38:43-08:00",
-        "exposureTimeSeconds": 2,
-        "fNumber": 2.8,
-        "iso": 1250
-      },
-      "webKey": "web/2026/12/814fa294-6f12-429e-a888-f279febe66a4.webp",
-      "webUrl": "https://photos.youwen.dev/web/2026/12/814fa294-6f12-429e-a888-f279febe66a4.webp",
-      "webBytes": 200238,
-      "webMime": "image/webp",
-      "webWidth": 1775,
-      "webHeight": 1183
     },
     {
       "id": "4cc77758-1f2c-4e27-87fd-491b04fd95a6",
