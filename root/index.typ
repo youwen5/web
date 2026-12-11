@@ -39,7 +39,7 @@ title: Youwen Wu >> Welcome Home.
 }
 
 #html.elem("p", attrs: (class: "prose-xl lg:prose-2xl lg:!mb-0"))[
-  #smallcaps(all: true)[Hi there. This is Youwen]. I study
+  #smallcaps(all: true)[Hi there. I'm Youwen.] I study
   #link("https://en.wikipedia.org/wiki/Abstract_nonsense")[abstract nonsense]
   and hack on computers at #link("https://berkeley.edu")[UC Berkeley], and I
   work at #link("https://alpa.ca/")[Alpaca Research.]
